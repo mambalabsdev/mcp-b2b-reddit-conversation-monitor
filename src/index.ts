@@ -207,7 +207,7 @@ server.registerTool(
       "Find Reddit conversations about a company, its competitors, a product category, or a topic. Reddit rows come from the Arctic Shift archive of public Reddit posts (no key; it needs subreddits to search, or 8 default business subreddits are used) or from your own Serper or Brave search key (reddit_route), with an automatic switch to the other route when the picked one fails; every row names its route in data_route. mode company: give company_domain (for example smartlead.ai) and get thread and comment rows that name the brand or its competitors, each tagged complaint, praise, comparison, alternative_request, switching, buying_intent, feature_request, or question, with sentiment, a 0 to 100 intent score, and a displacement_signal when a competitor draws a complaint, switch, or alternative request, plus one company summary row with share of voice per competitor. mode category: give category_keywords (for example cold email tools) and get the companies discussed most, with mention counts and sentiment. mode gap: give subreddits and or a topic and get recurring questions grouped by theme, with unanswered counts and the tools the answers named. Tags are rule based. Blocked or empty results come back free with a row_status saying so; a blocked run charges only the start fee. A run that does not succeed is returned as an error with its run ID. Read-only; requires an APIFY_TOKEN; Apify charges per thread, comment, and summary row returned.",
     annotations: {
       title: "Monitor Reddit conversations",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: false,
       openWorldHint: true,
