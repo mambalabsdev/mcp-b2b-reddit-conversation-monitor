@@ -145,10 +145,10 @@ Pay per event on Apify, billed to your Apify account. Prices in USD.
 
 | Event | Free plan | Bronze | Silver | Gold |
 |---|---|---|---|---|
-| `thread-row`, per thread row | $0.0018 | $0.0017 | $0.0016 | $0.0015 |
+| `thread-row`, per thread row | $0.0036 | $0.0034 | $0.0032 | $0.003 |
 | `comment-row`, per comment row | $0.001 | $0.00095 | $0.0009 | $0.00085 |
 | `summary-row`, per company summary, category company, or question theme row | $0.003 | $0.00285 | $0.0027 | $0.00255 |
-| `apify-actor-start`, per run start | $0.0005 | $0.0005 | $0.0005 | $0.0005 |
+| `apify-actor-start`, per run start | $0.0065 | $0.0065 | $0.0065 | $0.0065 |
 
 A blocked run charges only the start fee. Blocked, error, and no results rows, and rows skipped by `only_new`, are free. A row found through a fallback route costs the same as any row; the route that failed costs nothing.
 
