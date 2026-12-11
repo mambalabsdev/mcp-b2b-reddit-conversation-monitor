@@ -14,6 +14,8 @@
 
 An MCP server for the Mamba Labs B2B Reddit Conversation Monitor actor on Apify. Give it a company domain, product category keywords, or a topic. Each run reads public Reddit posts and comments through the route you pick (the Arctic Shift archive with no key, or your own Serper or Brave key) and returns tagged threads and comments, plus summary rows: share of voice against competitors, the most discussed companies in a category, or recurring questions grouped by theme. Every row names its route in `data_route`.
 
+![B2B Reddit Conversation Monitor output sample](docs/screenshots/b2b-reddit-conversation-monitor.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
